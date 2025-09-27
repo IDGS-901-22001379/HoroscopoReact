@@ -1,0 +1,138 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+/* === Fondo azul, morado y rosa animado === */
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg,
+    #1d4ed8,   /* azul oscuro */
+    #9333ea,   /* morado brillante */
+    #f472b6    /* rosa claro */
+  );
+  background-size: 200% 200%;
+  animation: gradientMove 15s ease infinite;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* === Títulos === */
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+/* === Botones básicos === */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s, transform 0.1s ease;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* === Card gradiente azul + morado === */
+.card-gradient {
+  background: linear-gradient(135deg, #2443e3 0%, #7a2ff3 100%);
+  color: #fff;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(15, 15, 35, .35);
+}
+.card-gradient .card-body {
+  background: linear-gradient(180deg, rgba(0,0,0,.10) 0%, rgba(0,0,0,.0) 100%);
+  border-radius: 14px;
+}
+
+/* === Avatar redondo de signos === */
+.avatar-round {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255,255,255,.8);
+  box-shadow: 0 4px 16px rgba(0,0,0,.25);
+}
+
+/* === Botón verde + amarillo combinado === */
+.btn-grad-green {
+  --start: #22c55e; /* verde */
+  --end:   #fde047; /* amarillo */
+  background: linear-gradient(135deg, var(--start), var(--end));
+  color: #0a0a0a;
+  border: none;
+  font-weight: 700;
+  transition: transform .08s ease-out, filter .15s ease;
+}
+.btn-grad-green:hover { filter: brightness(1.03); }
+.btn-grad-green:active { transform: translateY(1px) scale(.99); }
+
+/* === Inputs y labels === */
+.form-control {
+  border-radius: 12px;
+}
+.form-label {
+  font-weight: 600;
+}
+
+/* === Responsive: apila en móvil, columnas en desktop === */
+.stack-md {
+  display: grid;
+  gap: 1rem;
+}
+@media (min-width: 992px) {
+  .stack-md {
+    grid-template-columns: 1fr 1.3fr;
+    gap: 1.25rem;
+  }
+}
+
+/* === Light mode (opcional) === */
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}

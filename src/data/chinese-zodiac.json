@@ -1,0 +1,14 @@
+[
+  { "key": "rata",      "name": "Rata",      "desc": "Ingeniosa, adaptable y observadora." },
+  { "key": "bufalo",    "name": "Búfalo",    "desc": "Paciente, constante y confiable." },
+  { "key": "tigre",     "name": "Tigre",     "desc": "Valiente, competitivo y carismático." },
+  { "key": "conejo",    "name": "Conejo",    "desc": "Amable, cuidadoso y diplomático." },
+  { "key": "dragon",    "name": "Dragón",    "desc": "Energético, ambicioso y creativo." },
+  { "key": "serpiente", "name": "Serpiente", "desc": "Intuitiva, sabia y elegante." },
+  { "key": "caballo",   "name": "Caballo",   "desc": "Libre, enérgico y sociable." },
+  { "key": "cabra",     "name": "Cabra",     "desc": "Artística, sensible y cooperativa." },
+  { "key": "mono",      "name": "Mono",      "desc": "Curioso, ingenioso y versátil." },
+  { "key": "gallo",     "name": "Gallo",     "desc": "Directo, trabajador y metódico." },
+  { "key": "perro",     "name": "Perro",     "desc": "Leal, honesto y protector." },
+  { "key": "chancho",   "name": "Chancho",   "desc": "Generoso, alegre y confiable." }
+]

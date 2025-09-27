@@ -1,0 +1,17 @@
+.form-card {
+  background: linear-gradient(135deg, #38bdf8, #a3e635); /* azul cielo → verde limón */
+  border-radius: 16px;
+  border: none;
+  color: white;
+}
+
+.form-card .form-label {
+  color: white;
+}
+
+.form-card button {
+  background: linear-gradient(135deg, #22c55e, #fde047); /* verde → amarillo */
+  font-weight: bold;
+  border: none;
+  color: #0a0a0a;
+}
